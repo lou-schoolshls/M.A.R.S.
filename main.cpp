@@ -63,3 +63,7 @@ void wave() {
 
   centerServos(90)
 }
+
+void loop() {
+  wave()
+}
